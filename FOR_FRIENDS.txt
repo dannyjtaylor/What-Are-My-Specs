@@ -1,0 +1,72 @@
+═══════════════════════════════════════════════════════════
+  System Specs Tool - Quick Start Guide
+═══════════════════════════════════════════════════════════
+
+HOW TO USE:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. Double-click "SystemSpecs.exe"
+   
+2. If you see a Windows security warning:
+   • Click "More info"
+   • Click "Run anyway"
+   (This is normal - the app isn't signed, but it's safe!)
+
+3. Wait a few seconds - a window will open showing your specs
+
+4. Your specs are AUTOMATICALLY copied to your clipboard!
+
+5. Paste them anywhere:
+   • Discord chat
+   • Text file
+   • Email
+   • Anywhere!
+
+6. Close the window when done
+
+
+WHAT IT SHOWS:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✓ Your CPU (processor)
+✓ Your GPU (graphics card)
+✓ Your RAM (memory)
+✓ Your storage drives
+✓ Your motherboard
+✓ Power supply info
+✓ Cooling system info
+✓ And more!
+
+
+TROUBLESHOOTING:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Problem: Windows won't let me run it
+Solution: Click "More info" then "Run anyway" in the warning
+
+Problem: Nothing happens when I click it
+Solution: Wait 5-10 seconds, it takes time to load
+
+Problem: Some info shows as "Unknown"
+Solution: That's normal - some hardware info isn't detectable via software
+
+
+IS IT SAFE?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+YES! This tool only:
+• Reads your system information
+• Shows it on screen
+• Copies it to clipboard
+
+It does NOT:
+• Send anything online
+• Install anything
+• Change any settings
+• Access personal files
+
+
+Need help? Ask the person who sent you this file!
+
+═══════════════════════════════════════════════════════════
+
